@@ -1,0 +1,2 @@
+fit_success,fit_message,model_equation,axis_mapping,A,b,c,A_se,b_se,c_se,rmse,mae,r2,n_points,loss_min,loss_max,K_min,K_max,dN_min,dN_max
+True,OK,"z(K, dN) = A * exp(b * K + c * dN)","K=train_n_max, dN=steps_away",6.982581139739307,-0.038091094579986974,0.057616164180951335,0.4204790183050468,0.0027735523674280267,0.0012497640163852907,3.707717785309542,2.767469883879298,0.8989442959968995,556,1.486966736705928,55.33096360945809,8.0,49.0,1.0,42.0
